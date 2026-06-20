@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Brew Haven Cafe</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+  <div class="grain-overlay"></div>
+    <header class="navbar">
+      <a href="index.html" class="navbar-logo">Brew Haven Café</a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle-cb">
+      
+      <label for="menu-toggle" class="burger-box">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </label>
+
+      <nav class="navbar-links">
+        <a href="index.html" class="nav-item">Home</a>
+        <a href="about_us.html" class="nav-item">About Us</a>
+        <a href="menu.html" class="nav-item active">Menu</a>
+      </nav>
+
+      <div class="navbar-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Open Cart">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l1.313 7h8.17l1.313-7H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+          </svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <a href="about_us.html" class="btn-reserve">Reserve Table</a>
+      </div>
+    </header>
+
+    <section class="menu-hero-section" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&q=80&w=1600');">
+      <div class="menu-hero-content">
+        <h1 class="menu-hero-title">Our Signature Menu</h1>
+        <p class="menu-hero-subtitle">A curated selection of artisanal brews and soulful treats crafted for your perfect moment.</p>
+      </div>
+    </section>
+
+    <section class="filter-bar-section">
+      <div class="filter-bar-container">
+        <div class="search-box">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" class="search-icon">
+            <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
+          </svg>
+          <input type="text" id="searchInput" class="search-input" placeholder="Search for your favorite brew...">
+        </div>
+        <div class="filter-pills" id="filterPills">
+          <button class="pill active" data-filter="All">All</button>
+          <button class="pill" data-filter="Coffee">Coffee</button>
+          <button class="pill" data-filter="Tea">Tea</button>
+          <button class="pill" data-filter="Desserts">Desserts</button>
+          <button class="pill" data-filter="Breakfast">Breakfast</button>
+          <button class="pill" data-filter="Snacks">Snacks</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="pairings-section">
+      <div class="pairings-header">
+        <h2 class="section-title">Limited Time Pairings</h2>
+        <div class="carousel-controls">
+          <button class="carousel-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/></svg></button>
+          <button class="carousel-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"/></svg></button>
+        </div>
+      </div>
+      
+      <div class="pairings-grid">
+        <div class="combo-card dark-theme">
+          <div class="combo-image-box">
+            <img src="https://images.unsplash.com/photo-1618160702438-9b02ab6515c9?auto=format&fit=crop&w=800&h=600&q=80" alt="Morning Kickstart" class="combo-image">
+          </div>
+          <div class="combo-content">
+            <span class="combo-tag">LIMITED COMBO</span>
+            <h3 class="combo-title">Morning Kickstart</h3>
+            <p class="combo-desc">Your choice of House Blend Coffee paired with a warm Honey Glazed Croissant.</p>
+            <div class="combo-footer">
+              <span class="combo-price">$9.00</span>
+              <a href="#" class="btn-claim light">Claim Offer</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="combo-card light-theme">
+          <div class="combo-image-box">
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&h=600&q=80" alt="The Afternoon Calm" class="combo-image">
+          </div>
+          <div class="combo-content">
+            <span class="combo-tag">TEA TIME</span>
+            <h3 class="combo-title">The Afternoon Calm</h3>
+            <p class="combo-desc">Cold Brew Hibiscus Tea and a trio of hand-crafted artisan Macarons.</p>
+            <div class="combo-footer">
+              <span class="combo-price">$11.50</span>
+              <a href="#" class="btn-claim dark">Claim Offer</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="daily-brews-section">
+      <div class="section-header">
+        <h2 class="section-title">The Daily Brews</h2>
+      </div>
+
+      <div class="brews-grid">
+        
+        <div class="brew-card" data-category="Coffee">
+          <div class="brew-image-container">
+            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&h=600&q=80" alt="Caramel Macchiato" class="brew-image">
+            <span class="badge">BEST SELLER</span>
+          </div>
+          <div class="brew-content">
+            <div class="brew-header">
+              <h3 class="brew-title">Caramel Macchiato</h3>
+              <span class="brew-price">$5.50</span>
+            </div>
+            <p class="brew-desc">Velvety steamed milk marked with espresso and drizzled with our signature house-made caramel sauce.</p>
+            <button class="btn-add-cart">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l1.313 7h8.17l1.313-7H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="brew-card" data-category="Breakfast">
+          <div class="brew-image-container">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&h=600&q=80" alt="Honey Croissant" class="brew-image">
+          </div>
+          <div class="brew-content">
+            <div class="brew-header">
+              <h3 class="brew-title">Honey Croissant</h3>
+              <span class="brew-price">$4.75</span>
+            </div>
+            <p class="brew-desc">Twice-baked buttery pastry with a wild wildflower honey glaze and a hint of sea salt.</p>
+            <button class="btn-add-cart">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l1.313 7h8.17l1.313-7H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="brew-card" data-category="Coffee">
+          <div class="brew-image-container">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&h=600&q=80" alt="Signature Cold Brew" class="brew-image">
+          </div>
+          <div class="brew-content">
+            <div class="brew-header">
+              <h3 class="brew-title">Signature Cold Brew</h3>
+              <span class="brew-price">$6.25</span>
+            </div>
+            <p class="brew-desc">18-hour steep Ethiopian beans, resulting in a smooth, low-acidity profile with chocolate undertones.</p>
+            <button class="btn-add-cart">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l1.313 7h8.17l1.313-7H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="brew-card" data-category="Breakfast">
+          <div class="brew-image-container">
+            <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=800&h=600&q=80" alt="Harvest Avo Toast" class="brew-image">
+          </div>
+          <div class="brew-content">
+            <div class="brew-header">
+              <h3 class="brew-title">Harvest Avo Toast</h3>
+              <span class="brew-price">$12.00</span>
+            </div>
+            <p class="brew-desc">Smashed avocado, poached cage-free egg, and chili flakes on artisanal sourdough bread.</p>
+            <button class="btn-add-cart">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l1.313 7h8.17l1.313-7H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="brew-card" data-category="Desserts">
+          <div class="brew-image-container">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&h=600&q=80" alt="Midnight Ganache" class="brew-image">
+          </div>
+          <div class="brew-content">
+            <div class="brew-header">
+              <h3 class="brew-title">Midnight Ganache</h3>
+              <span class="brew-price">$8.50</span>
+            </div>
+            <p class="brew-desc">Triple-layered dark Belgian chocolate cake with a silky smooth espresso-infused ganache.</p>
+            <button class="btn-add-cart">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l1.313 7h8.17l1.313-7H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="brew-card" data-category="Tea">
+          <div class="brew-image-container">
+            <img src="https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?auto=format&fit=crop&w=800&h=600&q=80" alt="Ceremonial Matcha" class="brew-image">
+          </div>
+          <div class="brew-content">
+            <div class="brew-header">
+              <h3 class="brew-title">Ceremonial Matcha</h3>
+              <span class="brew-price">$6.75</span>
+            </div>
+            <p class="brew-desc">Premium Japanese ceremonial grade matcha whisked with oat milk and a touch of agave.</p>
+            <button class="btn-add-cart">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l1.313 7h8.17l1.313-7H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="brew-card" data-category="Snacks">
+          <div class="brew-image-container">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&h=600&q=80" alt="Artisan Pretzel" class="brew-image">
+          </div>
+          <div class="brew-content">
+            <div class="brew-header">
+              <h3 class="brew-title">Artisan Pretzel</h3>
+              <span class="brew-price">$4.50</span>
+            </div>
+            <p class="brew-desc">Warm, soft-baked pretzel sprinkled with coarse sea salt, served with a side of house mustard.</p>
+            <button class="btn-add-cart">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l1.313 7h8.17l1.313-7H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="brew-card" data-category="Snacks">
+          <div class="brew-image-container">
+            <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=800&h=600&q=80" alt="Roasted Mixed Nuts" class="brew-image">
+          </div>
+          <div class="brew-content">
+            <div class="brew-header">
+              <h3 class="brew-title">Roasted Mixed Nuts</h3>
+              <span class="brew-price">$5.00</span>
+            </div>
+            <p class="brew-desc">A savory blend of almonds, cashews, and pecans lightly roasted with rosemary and smoked paprika.</p>
+            <button class="btn-add-cart">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l1.313 7h8.17l1.313-7H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="brew-card" data-category="Snacks">
+          <div class="brew-image-container">
+            <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&h=600&q=80" alt="Energy Bites" class="brew-image">
+          </div>
+          <div class="brew-content">
+            <div class="brew-header">
+              <h3 class="brew-title">Energy Bites</h3>
+              <span class="brew-price">$4.25</span>
+            </div>
+            <p class="brew-desc">Three bite-sized treats made from oats, dark chocolate chips, peanut butter, and chia seeds.</p>
+            <button class="btn-add-cart">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l1.313 7h8.17l1.313-7H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+              Add to Order
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="load-more-container">
+        <button class="btn-load-more">
+          Load More Delights
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="8" fill="none" viewBox="0 0 12 8"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 1 5 5 5-5"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <footer class="main-footer">
+      <div class="footer-upper-grid">
+        
+        <div class="footer-col brand-col">
+          <a href="#" class="footer-logo">Brew Haven Café</a>
+          <p class="footer-tagline">
+            Crafting the perfect pour in a sanctuary designed for connection and calm.
+          </p>
+        </div>
+
+        <div class="footer-col info-col">
+          <h4 class="footer-heading">Contact Details</h4>
+          <address class="footer-address">
+            <p class="address-line">124 Artisan Alley, Heritage District</p>
+            <p class="address-line">Coffee Springs, CO 80202</p>
+            <a href="tel:+13035550192" class="footer-phone">+1 (303) 555-0192</a>
+          </address>
+        </div>
+
+        <div class="footer-col links-col">
+          <h4 class="footer-heading">Quick Links</h4>
+          <nav class="footer-nav">
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="about_us.html" class="footer-link">About Us</a>
+            <a href="menu.html" class="footer-link">Menu</a>
+          </nav>
+        </div>
+
+        <div class="footer-col mini-newsletter-col">
+          <h4 class="footer-heading">Newsletter</h4>
+          <p class="newsletter-caption">Join the brew club for exclusive tasting invites.</p>
+          <form class="footer-form" action="#" method="POST" onsubmit="event.preventDefault();">
+            <div class="footer-input-box">
+              <input 
+                type="email" 
+                class="footer-input" 
+                placeholder="Email Address" 
+                required 
+                aria-label="Email address for newsletter shortcut"
+              >
+            </div>
+            <button type="submit" class="btn-send" aria-label="Submit email address">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M15.854.146a.5.5 0 0 1 .11.54l-5.819 14.547a.75.75 0 0 1-1.329.124l-3.178-4.995L.643 7.184a.75.75 0 0 1 .124-1.33L15.314.037a.5.5 0 0 1 .54.11ZM6.636 10.07l2.761 4.338L14.13 2.576zm6.787-8.201L1.591 6.602l4.339 2.76z"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-lower-bar">
+        <p class="footer-copyright">&copy; 2024 Brew Haven Café. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Cart Overlay & Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button class="close-cart" id="closeCart">&times;</button>
+      </div>
+      <div class="cart-items" id="cartItemsContainer">
+        <!-- Cart items will be dynamically injected here -->
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total:</span>
+          <span id="cartTotalAmount">$0.00</span>
+        </div>
+        <button class="btn-checkout">Checkout</button>
+      </div>
+    </div>
+    <script src="cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Heaven Cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain-overlay"></div>
+  <!-- Navbar -->
+  <header class="navbar">
+  <a href="index.html" class="navbar-logo">Brew Haven Café</a>
+  <input type="checkbox" id="menu-toggle" class="menu-toggle-cb"> 
+  <label for="menu-toggle" class="burger-box">
+    <span class="burger-line"></span>
+    <span class="burger-line"></span>
+    <span class="burger-line"></span>
+  </label>
+  <nav class="navbar-links">
+    <a href="#" class="nav-item active">Home</a>
+    <a href="about_us.html" class="nav-item">About Us</a>
+    <a href="menu.html" class="nav-item">Menu</a>
+  </nav>
+  <div class="navbar-actions">
+    <a href="about_us.html" class="btn-reserve">Reserve Table</a>
+  </div>
+</header>
+<!-- Hero Section -->
+<section class="hero-section">
+  <div class="hero-content">
+    <h1 class="hero-title">Freshly Brewed Happiness in Every Cup</h1>
+    <p class="hero-subtitle">
+      Experience the perfect blend of artisanal coffee and a cozy atmosphere. 
+      Your daily sanctuary for specialty brews and handcrafted treats.
+    </p>
+    <div class="hero-actions">
+      <a href="menu.html" class="btn-primary">Explore Menu</a>
+      <a href="about_us.html" class="btn-secondary">Book a Table</a>
+    </div>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="features-section">
+  <div class="features-container"> 
+    <div class="feature-card">
+      <div class="icon-wrapper">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 3.5 1 9.8a7 7 0 0 1-9 8.2z"></path>
+          <path d="M9.1 14.1 15 8.3"></path>
+        </svg>
+      </div>
+      <h3 class="feature-title">Fresh Ingredients</h3>
+      <p class="feature-text">Sourced from local farms and premium global growers.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon-wrapper">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"></path>
+          <path d="M3 11v5a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path>
+          <path d="M5 18v2"></path>
+          <path d="M19 18v2"></path>
+        </svg>
+      </div>
+      <h3 class="feature-title">Cozy Ambience</h3>
+      <p class="feature-text">Designed as your "third place" for comfort and focus.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon-wrapper">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 20h.01"></path>
+          <path d="M8.5 16.5a5 5 0 0 1 7 0"></path>
+          <path d="M5 13a10 10 0 0 1 14 0"></path>
+          <path d="M1.5 9.5a15 15 0 0 1 21 0"></path>
+        </svg>
+      </div>
+      <h3 class="feature-title">Free WiFi</h3>
+      <p class="feature-text">High-speed connectivity for work or leisure browsing.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon-wrapper">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 2h12v3H6z"></path>
+          <path d="M18 5v13a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5"></path>
+          <path d="M10 14h4"></path>
+          <path d="M7 9h10"></path>
+          <path d="M6 18h12"></path>
+        </svg>
+      </div>
+      <h3 class="feature-title">Expert Baristas</h3>
+      <p class="feature-text">Mastering the art of the perfect pour, every time.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Menu Section -->
+<section class="menu-section">
+  <div class="menu-header">
+    <h2 class="menu-section-title">Our Signature Selection</h2>
+    <div class="title-underline"></div>
+  </div>
+  <div class="menu-grid">
+    <div class="menu-card">
+      <div class="image-container">
+        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&q=80&w=600" alt="Signature Latte" class="item-image">
+        <span class="price-badge">$5.50</span>
+      </div>
+      <div class="card-content">
+        <h3 class="item-title">Signature Latte</h3>
+        <p class="item-description">Velvety steamed milk poured over our double-shot house espresso blend.</p>
+        <button type="button" class="btn-add-order">Add to Order</button>
+      </div>
+    </div>
+    <div class="menu-card">
+      <div class="image-container">
+        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&q=80&w=600" alt="Espresso Macchiato" class="item-image">
+        <span class="price-badge">$4.25</span>
+      </div>
+      <div class="card-content">
+        <h3 class="item-title">Espresso Macchiato</h3>
+        <p class="item-description">Bold espresso 'marked' with a single spoonful of silky milk foam.</p>
+        <button type="button" class="btn-add-order">Add to Order</button>
+      </div>
+    </div>
+    <div class="menu-card">
+      <div class="image-container">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&q=80&w=600" alt="Artisan Pastry" class="item-image">
+        <span class="price-badge">$6.75</span>
+      </div>
+      <div class="card-content">
+        <h3 class="item-title">Artisan Pastry</h3>
+        <p class="item-description">Flaky, butter-layered croissant baked fresh every morning.</p>
+        <button type="button" class="btn-add-order">Add to Order</button>
+      </div>
+    </div>
+    <div class="menu-card">
+      <div class="image-container">
+        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&q=80&w=600" alt="Cold Brew" class="item-image">
+        <span class="price-badge">$5.00</span>
+      </div>
+      <div class="card-content">
+        <h3 class="item-title">Cold Brew</h3>
+        <p class="item-description">Slow-steeped for 18 hours for a smooth, low-acid finish.</p>
+        <button type="button" class="btn-add-order">Add to Order</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!--testimonials-section -->
+<section class="testimonials-section">
+  <div class="testimonials-header">
+    <h2 class="testimonials-title">What Our Guests Say</h2>
+    <div class="title-underline"></div>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <div class="star-rating">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+      </div>
+      <p class="testimonial-quote">
+        "The best atmosphere for remote work. The coffee is consistently excellent and the baristas are always so welcoming."
+      </p>
+      <div class="card-divider"></div>
+      <div class="user-profile">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=120" alt="Sarah Jenkins" class="user-avatar">
+        <div class="user-meta">
+          <h4 class="user-name">Sarah Jenkins</h4>
+          <span class="user-role">Graphic Designer</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="star-rating">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+      </div>
+      <p class="testimonial-quote">
+        "Their Cold Brew is genuinely the best in the city. I've become a regular here and it's my favorite morning ritual."
+      </p>
+      <div class="card-divider"></div>
+      <div class="user-profile">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=120" alt="Marcus Thorne" class="user-avatar">
+        <div class="user-meta">
+          <h4 class="user-name">Marcus Thorne</h4>
+          <span class="user-role">Software Engineer</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="star-rating">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+      </div>
+      <p class="testimonial-quote">
+        "I hosted a small book club here and the staff went above and beyond. The pastries are divine!"
+      </p>
+      <div class="card-divider"></div>
+      <div class="user-profile">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=120" alt="Elena Rodriguez" class="user-avatar">
+        <div class="user-meta">
+          <h4 class="user-name">Elena Rodriguez</h4>
+          <span class="user-role">University Professor</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Images Section -->
+<section class="gallery-section">
+  <div class="gallery-header">
+    <h2 class="gallery-title">Life at the Haven</h2>
+    <p class="gallery-subtitle">Follow us @BrewHavenCafe for your daily dose of inspiration.</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&q=80&w=600" alt="Coffee cup flatlay with notepad on wooden surface" class="gallery-img">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&q=80&w=600" alt="Barista pouring steamed milk making latte art" class="gallery-img">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=600" alt="Modern bright industrial cafe interior styling" class="gallery-img">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=600" alt="Artisanal retail coffee bean packaging bags on shelf" class="gallery-img">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=600" alt="Freshly baked chocolate chip muffins and pastries on display" class="gallery-img">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&q=80&w=600" alt="Traditional manual wooden coffee grinder with fresh beans" class="gallery-img">
+    </div>
+  </div>
+</section>
+
+<!-- newsletter-section -->
+<section class="newsletter-section">
+  <div class="newsletter-content">
+    <h2 class="newsletter-title">Join Our Coffee Community</h2>
+    <p class="newsletter-subtitle">Subscribe to get exclusive offers, brewing tips, and updates on new arrivals.</p>
+    <form class="newsletter-form" action="#" method="POST" onsubmit="event.preventDefault();">
+      <div class="input-wrapper">
+        <input 
+          type="email" 
+          class="newsletter-input" 
+          placeholder="Enter your email address" 
+          required 
+          aria-label="Email address for newsletter"
+        >
+      </div>
+      <button type="submit" class="btn-subscribe">Subscribe</button>
+    </form>
+  </div>
+</section>
+<!-- Footer -->
+<footer class="main-footer">
+  <div class="footer-upper-grid">
+    <div class="footer-col brand-col">
+      <a href="#" class="footer-logo">Brew Haven Café</a>
+      <p class="footer-tagline">
+        Crafting the perfect pour in a sanctuary designed for connection and calm.
+      </p>
+    </div>
+    <div class="footer-col info-col">
+      <h4 class="footer-heading">Contact Details</h4>
+      <address class="footer-address">
+        <p class="address-line">124 Artisan Alley, Heritage District</p>
+        <p class="address-line">Coffee Springs, CO 80202</p>
+        <a href="tel:+13035550192" class="footer-phone">+1 (303) 555-0192</a>
+      </address>
+    </div>
+    <div class="footer-col links-col">
+      <h4 class="footer-heading">Quick Links</h4>
+      <nav class="footer-nav">
+        <a href="index.html" class="footer-link">Home</a>
+        <a href="about_us.html" class="footer-link">About Us</a>
+        <a href="menu.html" class="footer-link">Menu</a>
+      </nav>
+    </div>
+    <div class="footer-col mini-newsletter-col">
+      <h4 class="footer-heading">Newsletter</h4>
+      <p class="newsletter-caption">Join the brew club for exclusive tasting invites.</p>
+      <form class="footer-form" action="#" method="POST" onsubmit="event.preventDefault();">
+        <div class="footer-input-box">
+          <input 
+            type="email" 
+            class="footer-input" 
+            placeholder="Email Address" 
+            required 
+            aria-label="Email address for newsletter shortcut"
+          >
+        </div>
+        <button type="submit" class="btn-send" aria-label="Submit email address">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M15.854.146a.5.5 0 0 1 .11.54l-5.819 14.547a.75.75 0 0 1-1.329.124l-3.178-4.995L.643 7.184a.75.75 0 0 1 .124-1.33L15.314.037a.5.5 0 0 1 .54.11ZM6.636 10.07l2.761 4.338L14.13 2.576zm6.787-8.201L1.591 6.602l4.339 2.76z"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-lower-bar">
+    <p class="footer-copyright">&copy; 2024 Brew Haven Café. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
